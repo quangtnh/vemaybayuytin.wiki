@@ -8,7 +8,7 @@ Theo lịch nghỉ Tết dương lịch được bộ Lao động – Thương b
 
 ## Những hãng hàng không nào đã mở bán vé máy bay Tết dương lịch 
 
-Rất nhiều hãng hàng không đã mở bán vé máy bay Tết dương lịch như Vietnam Airlines, Vietjet Air, Jetstar Pacific để phục vụ quý khách những chuyến bay tốt nhất nhân dịp Tết dương lịch bạn có thể về quê ăn Tết hoặc có những chuyến du lịch lý thú. Hãy tham khảo giá vé máy bay dự kiến của những hãng hàng không vào dịp Tết dương lịch từ Hà Nội đi đến các điểm trong nước như sau:
+Rất nhiều hãng hàng không đã mở [bán vé máy bay Tết dương lịch](https://vemaybayuytin.vn/info/ve-may-bay-tet-duong-lich.html) như Vietnam Airlines, Vietjet Air, Jetstar Pacific để phục vụ quý khách những chuyến bay tốt nhất nhân dịp Tết dương lịch bạn có thể về quê ăn Tết hoặc có những chuyến du lịch lý thú. Hãy tham khảo giá vé máy bay dự kiến của những hãng hàng không vào dịp Tết dương lịch từ Hà Nội đi đến các điểm trong nước như sau:
 
 Hà Nội – Sài Gòn: Jetstar (chỉ từ 500.000 vnđ), Vietjet Air ( chỉ từ 400.000vnđ), Vietnam Airlines (chỉ từ 800.000đ)
 Hà Nội – Đà Nẵng:  Jetstar ( chỉ từ 300.000vnđ), Vietjet Air (Chỉ từ 450 vnđ), Vietnam Airlines (chỉ từ 1.000.000vnđ)
@@ -21,7 +21,10 @@ Hà Nội – Cần Thơ: Vietjet Air (Chỉ từ 1.120.000vnđ), Vietnam Airlin
 
 Vé máy bay Tết dương lịch tuy giá có hơi cao tuy nhiên nếu biết cách thì bạn vẫn có thể mua vé máy bay Tết giá rẻ đấy nhé! Chúng tôi xin giới thiệu những mẹo mua vé máy bay Tết giá rẻ cho bạn. 
 
-Có rất nhiều cách để bạn có thể mua vé máy bay Tết giá rẻ. Nếu như có thời gian và kinh nghiệm bạn có thể tự săn vé máy bay giá rẻ. Bạn phải ngồi canh xem khi nào hãng hàng không có khuyến mãi, tinh thông IT, có sẵn thẻ visa để thanh toán trực tuyến,…Tuy nhiên, chúng tôi không khuyến khích cách làm này bởi đơn giản là việc tự săn vé máy bay không hề dễ dàng. Chỉ cần sai một ly là tiền mất và vé vẫn không thể đến tay. 
+Có rất nhiều cách để bạn có thể mua vé máy bay Tết giá rẻ. Nếu như có thời gian và kinh nghiệm bạn có thể tự săn vé máy bay giá rẻ. Bạn phải ngồi canh xem khi nào hãng hàng không có khuyến mãi, tinh thông IT, có sẵn thẻ visa để thanh toán trực tuyến,…Tuy nhiên, chúng tôi không khuyến khích cách làm này bởi đơn giản là việc tự săn vé máy bay không hề dễ dàng. Chỉ cần sai một ly là tiền mất và vé vẫn không thể đến tay.
+
+***
+* Xem thêm : [Kinh nghiệm săn vé máy bay 0 đồng của Vietjet](https://vemaybayuytin.tumblr.com/post/177470331113/kinh-nghi%E1%BB%87m-s%C4%83n-v%C3%A9-m%C3%A1y-bay-0-%C4%91%E1%BB%93ng-c%E1%BB%A7a-vietjet)
 
 Cách thứ hai, bạn có thể liên hệ với đại lý vé máy bay từ bây giờ để được tư vấn và đặt vé máy bay với mức giá tốt nhất! Bây giờ là thời điểm những hãng hàng không nội địa: Vietnam Airlines, Jetstar, Vietjet Air đã và đang mở bán vé máy bay Tết 
 ![ve may bay tet 2019 ](https://vemaybayuytin.vn/Upload/files/1/1/1/ve-may-bay-khuye-mai-di-da-lat-vietjetair.jpg)
