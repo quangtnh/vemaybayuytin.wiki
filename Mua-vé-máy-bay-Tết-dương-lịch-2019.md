@@ -4,7 +4,7 @@ Chỉ còn 4 tháng nữa là kết thúc năm 2018. Vào kỳ nghỉ Tết dư�
 
 Theo lịch nghỉ Tết dương lịch được bộ Lao động – Thương binh và Xã hội công bố thì Tết dương lịch 2019 người lao động sẽ được nghỉ liên tiếp 4 ngày. Thời gian nghỉ tết bắt đầu từ thứ 7 ngày 29/12/2018 đến hết thứ 3 ngày 1/1/2019. Với dịp nghỉ lễ dài ngày như vậy rất thích hợp để bạn có một chuyến đi thú vị. 
 
-[ve may bay tet 2019 ](https://vemaybayuytin.vn/Upload/files/1/1/1/28072018135742_ve-may-bay-tet-2019.jpg)
+![vé máy bay tết dương lịch 2019](https://vemaybayuytin.vn/Upload/files/1/1/1/28072018135742_ve-may-bay-tet-2019.jpg)
 
 ## Những hãng hàng không nào đã mở bán vé máy bay Tết dương lịch 
 
