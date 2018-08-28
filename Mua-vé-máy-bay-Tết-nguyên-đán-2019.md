@@ -1,4 +1,4 @@
-Chỉ còn 6 tháng nữa là đến tết nguyên đán 2019. Vì vậy mà rất nhiều người đã rục rịch chuẩn bị mua vé máy bay Tết 2019. Tuy nhiên mức giá vé máy bay Tết luôn ở mức cao hơn so với tất cả những dịp lễ khác trong năm và vé máy bay Tết thì “đắt hàng hơn tôm tươi”. Để tránh tình trạng hết vé hoặc mua vé máy bay Tết nguyên đán với giá cao ngất ngưởng thì bạn nên tranh thủ đặt vé máy bay sớm để được đại lý vé máy bay tư vấn những chuyến bay hợp lý nhất!
+Chỉ còn 6 tháng nữa là đến [tết nguyên đán 2019](https://vemaybayuytin.vn/info/dat-mua-ve-may-bay-tet-gia-re-2019.html). Vì vậy mà rất nhiều người đã rục rịch chuẩn bị mua vé máy bay Tết 2019. Tuy nhiên mức giá vé máy bay Tết luôn ở mức cao hơn so với tất cả những dịp lễ khác trong năm và vé máy bay Tết thì “đắt hàng hơn tôm tươi”. Để tránh tình trạng hết vé hoặc mua vé máy bay Tết nguyên đán với giá cao ngất ngưởng thì bạn nên tranh thủ đặt vé máy bay sớm để được đại lý vé máy bay tư vấn những chuyến bay hợp lý nhất!
 
 ## Tết nguyên đán 
 
