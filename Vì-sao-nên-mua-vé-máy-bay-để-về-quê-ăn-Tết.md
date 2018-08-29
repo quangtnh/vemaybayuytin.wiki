@@ -1,6 +1,6 @@
 Nỗi ám ảnh của những người con ăn Tết xa quê là không biết nên chọn di chuyển về quê bằng phương tiện nào? Hiểu được tâm lý lo lắng của bạn chúng tôi xin giới thiệu một phương tiện di chuyển vô cùng thuận lợi với giá cả hợp lý. Bạn muốn về quê ăn Tết tiện lợi nhất hãy nhanh tay mua vé máy bay Tết 2019 nhé!
 ## Hạn chế của việc di chuyển bằng đường bộ 
-### ## Di chuyển bằng xe khách 
+### Di chuyển bằng xe khách 
 Đừng biến những lần về quê trở thành nỗi ám ảnh kinh hoàng khi phải trải qua nhiều tiếng đồng hồ trên những chuyến xe khách Bắc – Nam. Những chiếc xe ọp ẹp, tồi tàn, không có điều hòa không khí, quạt thông gió, chưa nói đến độ đảm bảo an toàn. Riêng chất lượng dịch vụ đã khiến chúng ta phải lắc đầu chán nản. 
 Những ngày cận Tết ai cũng muốn được sớm về nhà để đoàn tụ với gia đình. Đó cũng là lý do mà rất nhiều hành khách “cắn rưng chịu đựng” cảnh nhà xe lùa khách như lùa vịt, thậm trí trên những chuyến xe khách đường dài khách không còn cả chỗ để đứng mà phụ xe vẫn tiếp tục nhồi nhét thêm khách để kiếm lợi nhuận. 
 Chưa kể rất nhiều hành khách chia sẻ rằng họ rất sợ hãi mỗi dịp Tết về ngồi trên xe khách. Lái xe đi ẩu khiến hành khách “thót tim”, phụ xe không những không giúp đỡ hành khách mà còn bặm trợn quát mắng khách. Có người chia sẻ nếu phải về quê ăn Tết bằng xe khách thì họ quyết định không về. 
@@ -12,8 +12,7 @@ Thứ hai, di chuyển bằng đường hàng không được coi là phương t
 Đặc biệt những dịch vụ khác của máy bay vô cùng tuyệt vời. Bạn sẽ được thưởng thức những bữa ăn ngon miệng, đầy đủ chất dinh dưỡng trong suốt hành trình bay. Ghế ngồi thoải mái sẽ khiến bạn như được nằm trên bộ sofa ở nhà sẽ giúp  bạn có một hành trình bay thoải mái nhất. Hệ thống công trình phụ đạt chuẩn 5 sao sẽ không còn khiến bạn ám ảnh với cảnh nhà vệ sinh hôi, bẩn nữa. 
 Đặc biệt nếu bạn mua vé máy bay Tết của Vietnam Airlines bạn sẽ được tới 20kg hành lý ký gửi. Với 20kg hành lý ký gửi đấy bạn sẽ thoải mái mua những món quà, đặc sản, về làm quà biếu Tết cho gia đình mà không còn phải băn khoăn lo lắng gì nhiều nữa.
 
-***
-- Xem thêm : 
+*** 
 * [Mua vé máy bay tết nguyên đán 2019](https://github.com/quangtnh/vemaybayuytin/wiki/Mua-v%C3%A9-m%C3%A1y-bay-T%E1%BA%BFt-nguy%C3%AAn-%C4%91%C3%A1n-2019)
 * [Mua vé máy bay tết dương lịch 2019](https://github.com/quangtnh/vemaybayuytin/wiki/Mua-v%C3%A9-m%C3%A1y-bay-T%E1%BA%BFt-d%C6%B0%C6%A1ng-l%E1%BB%8Bch-2019)
 
