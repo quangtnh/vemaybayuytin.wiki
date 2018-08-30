@@ -1,4 +1,4 @@
-Nỗi ám ảnh của những người con ăn Tết xa quê là không biết nên chọn di chuyển về quê bằng phương tiện nào? Hiểu được tâm lý lo lắng của bạn chúng tôi xin giới thiệu một phương tiện di chuyển vô cùng thuận lợi với giá cả hợp lý. Bạn muốn về quê ăn Tết tiện lợi nhất hãy nhanh tay mua vé máy bay Tết 2019 nhé!
+Nỗi ám ảnh của những người con ăn Tết xa quê là không biết nên chọn di chuyển về quê bằng phương tiện nào? Hiểu được tâm lý lo lắng của bạn chúng tôi xin giới thiệu một phương tiện di chuyển vô cùng thuận lợi với giá cả hợp lý. Bạn muốn về quê ăn Tết tiện lợi nhất hãy nhanh tay [mua vé máy bay Tết 2019](https://vemaybayuytin.vn/info/dat-mua-ve-may-bay-tet-gia-re-2019.html) nhé!
 
 ## Hạn chế của việc di chuyển bằng đường bộ 
 
