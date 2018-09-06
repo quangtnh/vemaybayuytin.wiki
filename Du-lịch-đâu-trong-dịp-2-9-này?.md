@@ -5,6 +5,7 @@ Dịp nghỉ lễ này bạn đã có ý định đi du lịch đâu chưa? Nế
 Bạn đã chán ngán cảnh mùng 2/9 phải ở nhà, những chương trình TV không hấp dẫn khiến bạn chán nản. Vậy thì đừng ngại ngùng “đổi gió” tới những điểm du lịch hấp dẫn để ngày lễ 2/9 không trôi qua một cách nhàm chán nhé!
 
 ![du lịch 2/9 ](https://sanvemaybaygiare.vn/Upload/files/0-1/1/d/636712996356644159.png)
+* [Du lịch Sapa có gì đẹp ?](https://www.linkedin.com/pulse/du-l%E1%BB%8Bch-sapa-c%C3%B3-g%C3%AC-%C4%91%E1%BA%B9p-v%C3%A9-m%C3%A1y-bay-uy-t%C3%ADn/) ?
 ### Hà Nội 
 
 Lý do vì sao tôi chọn Hà Nội là điểm đến đầu tiên là bởi Hà Nội là chứng nhân lịch sử sống cho ngày lễ độc lập 2/9. Nếu bạn yêu thích lịch sử, văn hóa thì hãy ghé thăm Quảng trường Ba Đình nơi chủ tịch Hồ Chí Minh đã đọc bản Tuyên ngôn độc lập lịch sử nhé!
