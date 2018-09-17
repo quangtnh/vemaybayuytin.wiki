@@ -1,4 +1,8 @@
 Sở dĩ người ta gọi Thành Đô là thành phố hạnh phúc nhất Trung Quốc là bởi vì Thành Đô không chỉ được thiên nhiên ban cho cảnh sắc sơn thủy hữu tình, cẩm tú hoa lệ mà còn bởi vì thành phố Thành Đô còn là quê hương của những mỹ nữa vạn người mê của Trung Quốc. Để tìm hiểu Thành Đô còn hạnh phúc vì những điểm nào nữa hãy mua vé máy bay đi Thành Đô để tìm hiểu nhé!
+
+* [Du lịch Trung Quốc cần lưu ý những điều gì?](https://www.linkedin.com/pulse/du-lịch-trung-quốc-cần-lưu-ý-những-điều-gì-vé-máy-bay-uy-tín)
+* [Mua vé máy bay đi Trung Quốc](https://vemaybayuytin.vn/info/ve-may-bay-di-trung-quoc.html)
+
 ![thành đô](https://sanvemaybaygiare.vn/Upload/files/0-1/1/d/636716492871757975.png)
 
 ## Những địa điểm du lịch hấp dẫn nhất ở Thành Đô 
